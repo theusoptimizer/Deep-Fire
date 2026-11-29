@@ -1,7 +1,0 @@
-{
-  "app": { "version": "1.1", "pkg": "https://raw.githubusercontent.com/theusoptimizer/Deep-Fire/main/deepfire-update.pkg" },
-  "plugins": [
-    { "id": "xbox", "name": "Xbox", "version": "0.13" },
-    { "id": "youtube", "name": "YouTube", "version": "0.11" }
-  ]
-}
